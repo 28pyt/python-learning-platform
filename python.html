@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python</title>
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+    <!-- custom css file link  -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="header">
+      <section class="flex">
+        <a href="home.html" class="logo">Easy Python</a>
+        <form action="search.html" method="post" class="search-form">
+          <input type="text" name="search_box" required placeholder="search courses..." maxlength="100">
+          <button type="submit" class="fas fa-search"></button>
+        </form>
+        <div class="icons">
+          <div id="menu-btn" class="fas fa-bars"></div>
+          <div id="search-btn" class="fas fa-search"></div>
+          <div id="user-btn" class="fas fa-user"></div>
+          <div id="toggle-btn" class="fas fa-sun"></div>
+        </div>
+        <div class="profile">
+          <img src="images/pic-1.jpg" class="image" alt="">
+          <h3 class="name">Mr Mohammed</h3>
+          <p class="role">founder</p>
+          <a href="profile.html" class="btn">view profile</a>
+          <div class="flex-btn">
+            <a href="login.html" class="option-btn">login</a>
+            <a href="register.html" class="option-btn">register</a>
+          </div>
+        </div>
+      </section>
+    </header>
+    <div class="side-bar">
+      <div id="close-btn">
+        <i class="fas fa-times"></i>
+      </div>
+      <div class="profile">
+        <img src="images/pic-1.jpg" class="image" alt="">
+        <h3 class="name">Mr Mohammed</h3>
+        <p class="role">founder</p>
+        <a href="profile.html" class="btn">view profile</a>
+      </div>
+      <nav class="navbar">
+        <a href="home.html">
+          <i class="fas fa-home"></i>
+          <span>home</span>
+        </a>
+        <a href="Python.html">
+          <i class="fa-brands fa-python"></i>
+          <span>Python</span>
+        </a>
+        <a href="book a course.html">
+          <i class="fa-regular fa-bookmark"></i>
+          <span>book a course</span>
+        </a>
+        <a href="events.html">
+          <i class="fa-solid fa-calendar-days"></i>
+          <span>events</span>
+        </a>
+        <a href="about.html">
+          <i class="fas fa-question"></i>
+          <span>about</span>
+        </a>
+        <a href="courses.html">
+          <i class="fas fa-graduation-cap"></i>
+          <span>courses</span>
+        </a>
+        <a href="teachers.html">
+          <i class="fas fa-chalkboard-user"></i>
+          <span>teachers</span>
+        </a>
+        <a href="contact.html">
+          <i class="fas fa-headset"></i>
+          <span>contact us</span>
+        </a>
+      </nav>
+    </div>
+    <div class="img-container" id="topimage1">
+      <img src="images/Python-Symbol.png" alt="python symbol">
+    </div>
+    <div class="img-container2" id="topimage2">
+      <img src="images/code.png" alt="python symbol">
+    </div>
+    <div class="python">
+      <h1 class="heading">What is Python?</h1>
+      <p>Python is one of the most known programming language. It was created by Guido van Rossum and released in 1991.</p>
+      <p>It is mainly used for:</p>
+      <ul>
+        <li>web development (server-side),</li>
+        <li>software development,</li>
+        <li>mathematics,</li>
+        <li>system scripting.</li>
+      </ul>
+      <h1 class="heading">What can Python do?</h1>
+      <ul>
+        <li>Python can be used on a server to create web applications.</li>
+        <li>Python can also be used alongside software to create workflows.</li>
+        <li>Python can be connected to database systems. Files coul be also modified and read.</li>
+        <li>Python can be used for big data and in performing complex mathematics.</li>
+        <li>Python can be used for rapid prototyping, or for production-ready software development.</li>
+      </ul>
+      <h1 class="heading">Why choose Python?</h1>
+      <ul>
+        <li>Python works on different platforms (Windows, Mac, Linux, Raspberry Pi, etc).</li>
+        <li>Python has a simple syntax similar to the English language.</li>
+        <li>Python has syntax that allows developers to write programs with fewer lines than some other programming languages.</li>
+        <li>Python runs on an interpreter system, meaning that code can be executed as soon as it is written. This means that prototyping can be very quick.</li>
+        <li>Python can be treated in a procedural way, an object-oriented way or a functional way.</li>
+      </ul>
+      <h1 class="heading">Python Syntax compared to other programming languages</h1>
+      <ul>
+        <li>Python was created with readability in mind and shares some characteristics with the English language, albeit with a mathematical bent.</li>
+        <li>Python uses new lines to complete a command, as opposed to other programming languages which often use semicolons or parentheses.</li>
+        <li>Python relies on indentation, using whitespace, to define scope; such as the scope of loops, functions and classes. Other programming languages often use curly-brackets for this purpose.</li>
+      </ul>
+    </div>
+    <div class="python-install">
+      <h2 class="sub-heading">Python Installation</h2>
+      <p>Many Windows PCs and Macs come pre-installed with Python.</p>
+      <p>To check if Python is installed on a Windows PC, search for Python in the Start menu, or run the following command in Command Prompt (cmd.exe):</p>
+      <code class="command">C:\Users\Your Name>python --version</code>
+      <p>To check on Linux or Mac, open the command line or Terminal and type:</p>
+      <code class="command">python --version</code>
+      <p>If Python is not installed on your computer, you can download it for free from the <a href="https://www.python.org/">official Python website</a>. </p>
+    </div>
+    <div class="python-quickstart">
+      <h2 class="sub-heading">Python Quickstart</h2>
+      <p>Python is an interpreted programming language, meaning you write Python (.py) files in a text editor and then execute them using the Python interpreter.</p>
+      <p>To run a Python file from the command line:</p>
+      <code class="command">C:\Users\Your Name>python helloworld.py</code>
+      <p>Where "helloworld.py" is the name of your Python file.</p>
+      <p>Let's create a simple Python file called helloworld.py:</p>
+      <pre>
+														<code class="python-code">print("Hello, World!")</code>
+													</pre>
+      <p>Save the file, navigate to its directory in the command line, and run:</p>
+      <code class="command">C:\Users\Your Name>python helloworld.py</code>
+      <p>The output should be:</p>
+      <pre>
+														<code class="python-output">Hello, World!</code>
+													</pre>
+      <p>Congratulations! You have successfully written and executed your first Python program.</p>
+    </div>
+    <div class="content">
+      <h1>Execute Python Syntax</h1>
+      <p>Python syntax can be executed directly in the Command Line:</p>
+      <pre>
+														<code>&gt;&gt;&gt; print("Hello, World!")
+   Hello, World!</code>
+													</pre>
+      <h2>Python Indentation</h2>
+      <p>Indentation is important in Python, as it is used to indicate a block of code:</p>
+      <h3>Example</h3>
+      <pre>
+														<code>if 5 &gt; 2:
+       print("Five is greater than two!")</code>
+													</pre>
+      <p>The number of spaces for indentation is up to the programmer.</p>
+      <h3>Python Variables</h3>
+      <p>Variables are created when a value is assigned to them:</p>
+      <h3>Example</h3>
+      <pre>
+														<code>x = 5
+   y = "Hello, World!"</code>
+													</pre>
+      <p>Python doesn't require variable declaration.</p>
+      <h3>Comments</h3>
+      <p>Comments start with a #:</p>
+      <h3>Example</h3>
+      <pre>
+														<code># This is a comment
+   print("Hello, World!")</code>
+													</pre>
+    </div>
+    <div class="python-comments">
+      <h1>Python Comments</h1>
+      <p>Comments in Python:</p>
+      <ul>
+        <li>Explain code</li>
+        <li>Improve readability</li>
+        <li>Prevent code execution during testing</li>
+      </ul>
+      <h2>Creating a Comment</h2>
+      <p>Comments start with a # and can be placed at the end of a line:</p>
+      <pre>
+														<code># This is a comment
+   print("Hello, World!")  # This is also a comment</code>
+													</pre>
+      <h2>Multiline Comments</h2>
+      <p>Python doesn't have a syntax for multiline comments. You can use # for each line or a multiline string:</p>
+      <pre>
+														<code># This is a comment
+   # written in
+   # more than just one line</code>
+													</pre>
+      <p>Or:</p>
+      <pre>
+														<code>"""
+   This is a comment
+   written in
+   more than just one line
+   """</code>
+													</pre>
+    </div>
+    <div class="python-variables">
+      <h1>Python Variables</h1>
+      <p>Variables store data values in Python.</p>
+      <h2>Creating Variables</h2>
+      <p>Variables are created when values are assigned to them:</p>
+      <h3>Example</h3>
+      <pre>
+														<code>x = 5
+   y = "John"</code>
+													</pre>
+      <p>Python variables don't need declaration.</p>
+      <h2>Casting</h2>
+      <p>Casting changes the data type of a variable:</p>
+      <h3>Example</h3>
+      <pre>
+														<code>x = str(3)    # x is now '3'
+   y = int(3)    # y is now 3
+   z = float(3)  # z is now 3.0</code>
+													</pre>
+      <h2>Get the Type</h2>
+      <p>Use <code>type()</code> to get the data type of a variable: </p>
+      <h3>Example</h3>
+      <pre>
+														<code>x = 5
+   y = "John"
+   print(type(x))
+   print(type(y))</code>
+													</pre>
+      <h2>Quotes and Case-Sensitivity</h2>
+      <p>String variables can use single or double quotes, and variable names are case-sensitive:</p>
+      <h3>Example</h3>
+      <pre>
+														<code>x = "John"
+   # is the same as
+   x = 'John'
+   a = 4
+   A = "Sally"
+   # A will not overwrite a</code>
+													</pre>
+    </div>
+    <div class="content">
+      <h1 class="heading">Python Data Types</h1>
+      <p>Built-in Data Types</p>
+      <p>In programming, data type is an important concept.</p>
+      <p>Variables can store data of different types, and different types can do different things.</p>
+      <p>Python has the following data types built-in by default, in these categories:</p>
+      <ul>
+        <li>Text Type: str</li>
+        <li>Numeric Types: int, float, complex</li>
+        <li>Sequence Types: list, tuple, range</li>
+        <li>Mapping Type: dict</li>
+        <li>Set Types: set, frozenset</li>
+        <li>Boolean Type: bool</li>
+        <li>Binary Types: bytes, bytearray, memoryview</li>
+        <li>None Type: NoneType</li>
+      </ul>
+      <p>Getting the Data Type</p>
+      <p>You can get the data type of any object by using the type() function:</p>
+      <pre>
+														<code>Example:
+x = 5
+print(type(x))</code>
+													</pre>
+      <p>Setting the Data Type</p>
+      <p>In Python, the data type is set when you assign a value to a variable:</p>
+      <table class="data-table">
+        <tr>
+          <th>Example</th>
+          <th>Data Type</th>
+        </tr>
+        <tr>
+          <td>x = "Hello World"</td>
+          <td>str</td>
+        </tr>
+        <tr>
+          <td>x = 20</td>
+          <td>int</td>
+        </tr>
+        <tr>
+          <td>x = 20.5</td>
+          <td>float</td>
+        </tr>
+        <tr>
+          <td>x = 1j</td>
+          <td>complex</td>
+        </tr>
+        <tr>
+          <td>x = ["apple", "banana", "cherry"]</td>
+          <td>list</td>
+        </tr>
+        <tr>
+          <td>x = ("apple", "banana", "cherry")</td>
+          <td>tuple</td>
+        </tr>
+        <tr>
+          <td>x = range(6)</td>
+          <td>range</td>
+        </tr>
+        <tr>
+          <td>x = {"name" : "John", "age" : 36}</td>
+          <td>dict</td>
+        </tr>
+        <tr>
+          <td>x = {"apple", "banana", "cherry"}</td>
+          <td>set</td>
+        </tr>
+        <tr>
+          <td>x = frozenset({"apple", "banana", "cherry"})</td>
+          <td>frozenset</td>
+        </tr>
+        <tr>
+          <td>x = True</td>
+          <td>bool</td>
+        </tr>
+        <tr>
+          <td>x = b"Hello"</td>
+          <td>bytes</td>
+        </tr>
+        <tr>
+          <td>x = bytearray(5)</td>
+          <td>bytearray</td>
+        </tr>
+        <tr>
+          <td>x = memoryview(bytes(5))</td>
+          <td>memoryview</td>
+        </tr>
+        <tr>
+          <td>x = None</td>
+          <td>NoneType</td>
+        </tr>
+      </table>
+      <p>Setting the Specific Data Type</p>
+      <p>If you want to specify the data type, you can use the following constructor functions:</p>
+      <table class="data-table">
+        <tr>
+          <th>Example</th>
+          <th>Data Type</th>
+        </tr>
+        <tr>
+          <td>x = str("Hello World")</td>
+          <td>str</td>
+        </tr>
+        <tr>
+          <td>x = int(20)</td>
+          <td>int</td>
+        </tr>
+        <tr>
+          <td>x = float(20.5)</td>
+          <td>float</td>
+        </tr>
+        <tr>
+          <td>x = complex(1j)</td>
+          <td>complex</td>
+        </tr>
+        <tr>
+          <td>x = list(("apple", "banana", "cherry"))</td>
+          <td>list</td>
+        </tr>
+        <tr>
+          <td>x = tuple(("apple", "banana", "cherry"))</td>
+          <td>tuple</td>
+        </tr>
+        <tr>
+          <td>x = range(6)</td>
+          <td>range</td>
+        </tr>
+        <tr>
+          <td>x = dict(name="John", age=36)</td>
+          <td>dict</td>
+        </tr>
+        <tr>
+          <td>x = set(("apple", "banana </td>
+          <td>set</td>
+        </tr>
+        <tr>
+          <td>x = frozenset(("apple", "banana", "cherry"))</td>
+          <td>frozenset</td>
+        </tr>
+        <tr>
+          <td>x = bool(5)</td>
+          <td>bool</td>
+        </tr>
+        <tr>
+          <td>x = bytes(5)</td>
+          <td>bytes</td>
+      </table>
+      <div class="python-numbers">
+        <h1>Python Numbers</h1>
+        <p>There are three numeric types in Python:</p>
+        <ul>
+          <li>int</li>
+          <li>float</li>
+          <li>complex</li>
+        </ul>
+        <p>Variables of numeric types are created when you assign a value to them:</p>
+        <h2>Example</h2>
+        <p>Get your own Python Server</p>
+        <pre>
+																<code>x = 1    # int
+		y = 2.8  # float
+		z = 1j   # complex</code>
+															</pre>
+        <p>To verify the type of any object in Python, use the type() function:</p>
+        <h2>Example</h2>
+        <pre>
+																<code>print(type(x))
+		print(type(y))
+		print(type(z))</code>
+															</pre>
+        <h3>Int</h3>
+        <p>Int, or integer, is a whole number, positive or negative, without decimals, of unlimited length.</p>
+        <h2>Example</h2>
+        <p>Integers:</p>
+        <pre>
+																<code>x = 1
+		y = 35656222554887711
+		z = -3255522</code>
+															</pre>
+        <!-- Other examples for float and complex types omitted for brevity -->
+        <h3>Type Conversion</h3>
+        <p>You can convert from one type to another with the int(), float(), and complex() methods:</p>
+        <h2>Example</h2>
+        <p>Convert from one type to another:</p>
+        <pre>
+																<code>x = 1    # int
+		y = 2.8  # float
+		z = 1j   # complex
+
+		# Convert from int to float:
+		a = float(x)
+
+		# Convert from float to int:
+		b = int(y)
+
+		# Convert from int to complex:
+		c = complex(x)
+
+		print(a)
+		print(b)
+		print(c)
+
+		print(type(a))
+		print(type(b))
+		print(type(c))</code>
+															</pre>
+        <p>Note: You cannot convert complex numbers into another number type.</p>
+        <h3>Random Number</h3>
+        <p>Python does not have a random() function to make a random number, but Python has a built-in module called random that can be used to make random numbers:</p>
+        <h2>Example</h2>
+        <p>Import the random module, and display a random number between 1 and 9:</p>
+        <pre>
+																<code>import random
+
+		print(random.randrange(1, 10))</code>
+															</pre>
+      </div>
+      <div class="python-casting">
+        <h1>Python Casting</h1>
+        <p>Specify a Variable Type</p>
+        <p>There may be times when you want to specify a type on to a variable. This can be done with casting. Python is an object-orientated language, and as such it uses classes to define data types, including its primitive types.</p>
+        <p>Casting in python is therefore done using constructor functions:</p>
+        <h2>int() - constructs an integer number from an integer literal, a float literal (by removing all decimals), or a string literal (providing the string represents a whole number)</h2>
+        <p>Example:</p>
+        <pre>
+																<code>x = int(1)   # x will be 1
+		y = int(2.8) # y will be 2
+		z = int("3") # z will be 3</code>
+															</pre>
+        <h2>float() - constructs a float number from an integer literal, a float literal or a string literal (providing the string represents a float or an integer)</h2>
+        <p>Example:</p>
+        <pre>
+																<code>x = float(1)     # x will be 1.0
+		y = float(2.8)   # y will be 2.8
+		z = float("3")   # z will be 3.0
+		w = float("4.2") # w will be 4.2</code>
+															</pre>
+        <h2>str() - constructs a string from a wide variety of data types, including strings, integer literals and float literals</h2>
+        <p>Example:</p>
+        <pre>
+																<code>x = str("s1") # x will be 's1'
+		y = str(2)    # y will be '2'
+		z = str(3.0)  # z will be '3.0'</code>
+															</pre>
+      </div>
+      <div class="python-strings">
+        <h1>Python Strings</h1>
+        <p>Strings in Python are surrounded by either single quotation marks or double quotation marks.</p>
+        <p>'hello' is the same as "hello".</p>
+        <p>You can display a string literal with the print() function:</p>
+        <pre>
+																<code>print("Hello")
+		print('Hello')</code>
+															</pre>
+        <h2>Assign String to a Variable</h2>
+        <p>Assigning a string to a variable is done with the variable name followed by an equal sign and the string:</p>
+        <pre>
+																<code>a = "Hello"
+		print(a)</code>
+															</pre>
+        <h2>Multiline Strings</h2>
+        <p>You can assign a multiline string to a variable by using three quotes:</p>
+        <p>You can use three double quotes:</p>
+        <pre>
+																<code>a = """Lorem ipsum dolor sit amet,
+		consectetur adipiscing elit,
+		sed do eiusmod tempor incididunt
+		ut labore et dolore magna aliqua."""
+		print(a)</code>
+															</pre>
+        <p>Or three single quotes:</p>
+        <pre>
+																<code>a = '''Lorem ipsum dolor sit amet,
+		consectetur adipiscing elit,
+		sed do eiusmod tempor incididunt
+		ut labore et dolore magna aliqua.'''
+		print(a)</code>
+															</pre>
+        <p>Note: in the result, the line breaks are inserted at the same position as in the code.</p>
+        <h2>Strings are Arrays</h2>
+        <p>Like many other popular programming languages, strings in Python are arrays of bytes representing Unicode characters.</p>
+        <p>However, Python does not have a character data type; a single character is simply a string with a length of 1.</p>
+        <p>Square brackets can be used to access elements of the string.</p>
+        <pre>
+																<code>a = "Hello, World!"
+		print(a[1])</code>
+															</pre>
+        <h2>Looping Through a String</h2>
+        <p>Since strings are arrays, we can loop through the characters in a string with a for loop:</p>
+        <pre>
+																<code>for x in "banana":
+		  print(x)</code>
+															</pre>
+        <h2>String Length</h2>
+        <p>To get the length of a string, use the len() function:</p>
+        <pre>
+																<code>a = "Hello, World!"
+		print(len(a))</code>
+															</pre>
+        <h2>Check String</h2>
+        <p>To check if a certain phrase or character is present in a string, we can use the keyword <code>in</code>: </p>
+        <pre>
+																<code>txt = "The best things in life are free!"
+		print("free" in txt)</code>
+															</pre>
+        <p>Use it in an if statement:</p>
+        <pre>
+																<code>txt = "The best things in life are free!"
+		if "free" in txt:
+		  print("Yes, 'free' is present.")</code>
+															</pre>
+        <h2>Check if NOT</h2>
+        <p>To check if a certain phrase or character is NOT present in a string, we can use the keyword <code>not in</code>: </p>
+        <pre>
+																<code>txt = "The best things in life are free!"
+		print("expensive" not in txt)</code>
+															</pre>
+        <p>Use it in an if statement:</p>
+        <pre>
+																<code>txt = "The best things in life are free!"
+		if "expensive" not in txt:
+		  print("No, 'expensive' is NOT present.")</code>
+															</pre>
+      </div>
+      <div class="python-booleans">
+        <h1>Python Booleans</h1>
+        <p>Booleans represent one of two values: True or False.</p>
+        <h2>Boolean Values</h2>
+        <p>In programming, you often need to know if an expression is True or False.</p>
+        <p>You can evaluate any expression in Python, and get one of two answers, True or False.</p>
+        <p>When you compare two values, the expression is evaluated and Python returns the Boolean answer:</p>
+        <pre>
+																<code>print(10 > 9)
+	print(10 == 9)
+	print(10 < 9)
+																</code>
+															</pre>
+        <h2>Using Booleans in If Statements</h2>
+        <p>When you run a condition in an if statement, Python returns True or False:</p>
+        <p>Print a message based on whether the condition is True or False:</p>
+        <pre>
+																<code>a = 200
+	b = 33
+
+	if b > a:
+	  print("b is greater than a")
+	else:
+	  print("b is not greater than a")</code>
+															</pre>
+      </div>
+      <div class="python-operators">
+        <h1>Python Operators</h1>
+        <p>Operators are used to perform operations on variables and values.</p>
+        <p>In the example below, we use the + operator to add together two values:</p>
+        <pre>
+																<code>print(10 + 5)</code>
+															</pre>
+        <p>Python divides the operators into the following groups:</p>
+        <ul>
+          <li>Arithmetic operators</li>
+          <li>Assignment operators</li>
+          <li>Comparison operators</li>
+          <li>Logical operators</li>
+          <li>Identity operators</li>
+          <li>Membership operators</li>
+          <li>Bitwise operators</li>
+        </ul>
+      </div>
+      <div class="python-lists">
+        <h1>Python Lists</h1>
+        <p>
+          <code>mylist = ["apple", "banana", "cherry"]</code>
+        </p>
+        <p>Lists are used to store multiple items in a single variable.</p>
+        <p>Lists are one of 4 built-in data types in Python used to store collections of data, the other 3 are Tuple, Set, and Dictionary, all with different qualities and usage.</p>
+        <p>Lists are created using square brackets:</p>
+        <pre>
+																<code>thislist = ["apple", "banana", "cherry"]
+	print(thislist)</code>
+															</pre>
+        <h2>List Items</h2>
+        <p>List items are ordered, changeable, and allow duplicate values.</p>
+        <ul>
+          <li>
+            <strong>Ordered:</strong> When we say that lists are ordered, it means that the items have a defined order, and that order will not change. If you add new items to a list, the new items will be placed at the end of the list.
+          </li>
+          <li>
+            <strong>Changeable:</strong> The list is changeable, meaning that we can change, add, and remove items in a list after it has been created.
+          </li>
+          <li>
+            <strong>Allow Duplicates:</strong> Since lists are indexed, lists can have items with the same value.
+          </li>
+        </ul>
+        <p>Example:</p>
+        <pre>
+																<code>thislist = ["apple", "banana", "cherry", "apple", "cherry"]
+	print(thislist)</code>
+															</pre>
+      </div>
+      <div class="python-tuples">
+        <h1>Python Tuples</h1>
+        <p>
+          <code>mytuple = ("apple", "banana", "cherry")</code>
+        </p>
+        <p>Tuples are used to store multiple items in a single variable.</p>
+        <p>Tuple is one of 4 built-in data types in Python used to store collections of data, the other 3 are List, Set, and Dictionary, all with different qualities and usage.</p>
+        <p>A tuple is a collection which is ordered and unchangeable.</p>
+        <p>Tuples are written with round brackets:</p>
+        <pre>
+																<code>thistuple = ("apple", "banana", "cherry")
+	print(thistuple)</code>
+															</pre>
+        <h2>Tuple Items</h2>
+        <p>Tuple items are ordered, unchangeable, and allow duplicate values.</p>
+        <ul>
+          <li>
+            <strong>Ordered:</strong> When we say that tuples are ordered, it means that the items have a defined order, and that order will not change.
+          </li>
+          <li>
+            <strong>Unchangeable:</strong> Tuples are unchangeable, meaning that we cannot change, add or remove items after the tuple has been created.
+          </li>
+          <li>
+            <strong>Allow Duplicates:</strong> Since tuples are indexed, they can have items with the same value.
+          </li>
+        </ul>
+        <p>Example:</p>
+        <pre>
+																<code>thistuple = ("apple", "banana", "cherry", "apple", "cherry")
+	print(thistuple)</code>
+															</pre>
+      </div>
+      <div class="python-sets">
+        <h1>Python Sets</h1>
+        <p>
+          <code>myset = {"apple", "banana", "cherry"}</code>
+        </p>
+        <p>Sets are used to store multiple items in a single variable.</p>
+        <p>Set is one of 4 built-in data types in Python used to store collections of data, the other 3 are List, Tuple, and Dictionary, all with different qualities and usage.</p>
+        <p>A set is a collection which is unordered, unchangeable*, and unindexed.</p>
+        <p>* Note: Set items are unchangeable, but you can remove items and add new items.</p>
+        <p>Sets are written with curly brackets:</p>
+        <pre>
+																<code>thisset = {"apple", "banana", "cherry"}
+	print(thisset)</code>
+															</pre>
+        <p>Note: Sets are unordered, so you cannot be sure in which order the items will appear.</p>
+        <h2>Set Items</h2>
+        <p>Set items are unordered, unchangeable, and do not allow duplicate values.</p>
+        <ul>
+          <li>
+            <strong>Unordered:</strong> Unordered means that the items in a set do not have a defined order. Set items can appear in a different order every time you use them, and cannot be referred to by index or key.
+          </li>
+        </ul>
+      </div>
+      <div class="python-dictionaries">
+        <h1>Python Dictionaries</h1>
+        <p>
+          <code>thisdict = { "brand": "Ford", "model": "Mustang", "year": 1964 }</code>
+        </p>
+        <p>Dictionaries are used to store data values in key:value pairs.</p>
+        <p>A dictionary is a collection which is ordered*, changeable and do not allow duplicates.</p>
+        <p>* As of Python version 3.7, dictionaries are ordered. In Python 3.6 and earlier, dictionaries are unordered.</p>
+        <p>Dictionaries are written with curly brackets, and have keys and values:</p>
+        <pre>
+																<code>thisdict = {
+	  "brand": "Ford",
+	  "model": "Mustang",
+	  "year": 1964
+	}
+	print(thisdict)</code>
+															</pre>
+        <h2>Dictionary Items</h2>
+        <p>Dictionary items are ordered, changeable, and do not allow duplicates.</p>
+        <p>Dictionary items are presented in key:value pairs, and can be referred to by using the key name.</p>
+        <h3>Ordered or Unordered?</h3>
+        <p>As of Python version 3.7, dictionaries are ordered. In Python 3.6 and earlier, dictionaries are unordered.</p>
+        <p>When we say that dictionaries are ordered, it means that the items have a defined order, and that order will not change.</p>
+        <p>Unordered means that the items do not have a defined order, you cannot refer to an item by using an index.</p>
+        <h3>Changeable</h3>
+        <p>Dictionaries are changeable, meaning that we can change, add or remove items after the dictionary has been created.</p>
+        <h3>Duplicates Not Allowed</h3>
+        <p>Dictionaries cannot have two items with the same key.</p>
+        <p>Duplicate values will overwrite existing values:</p>
+        <pre>
+																<code>thisdict = {
+	  "brand": "Ford",
+	  "model": "Mustang",
+	  "year": 1964,
+	  "year": 2020
+	}
+	print(thisdict)</code>
+															</pre>
+      </div>
+      <div class="python-if-else">
+        <h1>Python If ... Else</h1>
+        <p>Python supports the usual logical conditions from mathematics:</p>
+        <ul>
+          <li>Equals: <code>a == b</code>
+          </li>
+          <li>Not Equals: <code>a != b</code>
+          </li>
+          <li>Less than: <code>a &lt; b</code>
+          </li>
+          <li>Less than or equal to: <code>a &lt;= b</code>
+          </li>
+          <li>Greater than: <code>a &gt; b</code>
+          </li>
+          <li>Greater than or equal to: <code>a &gt;= b</code>
+          </li>
+        </ul>
+        <p>These conditions can be used in several ways, most commonly in "if statements" and loops.</p>
+        <h2>If Statement</h2>
+        <pre>
+																<code>a = 33
+b = 200
+if b &gt; a:
+  print("b is greater than a")</code>
+															</pre>
+        <p>In this example, we use two variables, <code>a</code> and <code>b</code>, which are used as part of the if statement to test whether <code>b</code> is greater than <code>a</code>. As <code>a</code> is 33 and <code>b</code> is 200, we know that 200 is greater than 33, so we print to the screen that "b is greater than a". </p>
+        <h2>Indentation</h2>
+        <p>Python relies on indentation (whitespace at the beginning of a line) to define scope in the code. Other programming languages often use curly-brackets for this purpose.</p>
+        <pre>
+																<code>a = 33
+b = 200
+if b &gt; a:
+print("b is greater than a") # you will get an error</code>
+															</pre>
+        <h2>Elif</h2>
+        <pre>
+																<code>a = 33
+b = 33
+if b &gt; a:
+  print("b is greater than a")
+elif a == b:
+  print("a and b are equal")</code>
+															</pre>
+        <p>In this example, <code>a</code> is equal to <code>b</code>, so the first condition is not true, but the <code>elif</code> condition is true, so we print to the screen that "a and b are equal". </p>
+        <h2>Else</h2>
+        <pre>
+																<code>a = 200
+b = 33
+if b &gt; a:
+  print("b is greater than a")
+elif a == b:
+  print("a and b are equal")
+else:
+  print("a is greater than b")</code>
+															</pre>
+        <p>In this example, <code>a</code> is greater than <code>b</code>, so the first condition is not true, also the <code>elif</code> condition is not true, so we go to the <code>else</code> condition and print to the screen that "a is greater than b". </p>
+        <h2>Short Hand If</h2>
+        <pre>
+																<code>if a &gt; b: print("a is greater than b")</code>
+															</pre>
+        <h2>Short Hand If ... Else</h2>
+        <pre>
+																<code>a = 2
+b = 330
+print("A") if a &gt; b else print("B")</code>
+															</pre>
+        <p>This technique is known as Ternary Operators, or Conditional Expressions.</p>
+        <pre>
+																<code>a = 330
+b = 330
+print("A") if a &gt; b else print("=") if a == b else print("B")</code>
+															</pre>
+        <h2>And</h2>
+        <pre>
+																<code>a = 200
+b = 33
+c = 500
+if a &gt; b and c &gt; a:
+  print("Both conditions are True")</code>
+															</pre>
+        <h2>Or</h2>
+        <pre>
+																<code>a = 200
+b = 33
+c = 500
+if a &gt; b or a &gt; c:
+  print("At least one of the conditions is True")</code>
+															</pre>
+        <h2>Not</h2>
+        <pre>
+																<code>a = 33
+b = 200
+if not a &gt; b:
+  print("a is NOT greater than b")</code>
+															</pre>
+        <h2>Nested If</h2>
+        <pre>
+																<code>x = 41
+
+if x &gt; 10:
+  print("Above ten,")
+  if x &gt; 20:
+    print("and also above 20!")
+  else:
+    print("but not above 20.")</code>
+															</pre>
+        <h2>The pass Statement</h2>
+        <p>If statements cannot be empty, but if you for some reason have an if statement with no content, put in the pass statement to avoid getting an error.</p>
+        <pre>
+																<code>a = 33
+b = 200
+
+if b &gt; a:
+  pass</code>
+															</pre>
+      </div>
+      <div class="python-loops">
+        <h1>Python Loops</h1>
+        <p>Python has two primitive loop commands:</p>
+        <ul>
+          <li>while loops</li>
+          <li>for loops</li>
+        </ul>
+        <h2>The while Loop</h2>
+        <p>With the while loop we can execute a set of statements as long as a condition is true.</p>
+        <pre>
+																<code>i = 1
+while i &lt; 6:
+  print(i)
+  i += 1</code>
+															</pre>
+        <p>Note: remember to increment <code>i</code>, or else the loop will continue forever. </p>
+        <h3>The break Statement</h3>
+        <p>With the break statement we can stop the loop even if the while condition is true.</p>
+        <pre>
+																<code>i = 1
+while i &lt; 6:
+  print(i)
+  if i == 3:
+    break
+  i += 1</code>
+															</pre>
+        <h3>The continue Statement</h3>
+        <p>With the continue statement we can stop the current iteration, and continue with the next.</p>
+        <pre>
+																<code>i = 0
+while i &lt; 6:
+  i += 1
+  if i == 3:
+    continue
+  print(i)</code>
+															</pre>
+        <h3>The else Statement</h3>
+        <p>With the else statement we can run a block of code once when the condition no longer is true.</p>
+        <pre>
+																<code>i = 1
+while i &lt; 6:
+  print(i)
+  i += 1
+else:
+  print("i is no longer less than 6")</code>
+															</pre>
+      </div>
+      <div class="python-for-loops">
+        <h1>Python For Loops</h1>
+        <h2>Introduction</h2>
+        <p> A for loop is used for iterating over a sequence (that is either a list, a tuple, a dictionary, a set, or a string). This is less like the for keyword in other programming languages, and works more like an iterator method as found in other object-orientated programming languages. With the for loop we can execute a set of statements, once for each item in a list, tuple, set etc. </p>
+        <h2>Example</h2>
+        <p>Print each fruit in a fruit list:</p>
+        <pre>
+																<code>fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  print(x)</code>
+															</pre>
+        <h2>Looping Through a String</h2>
+        <p>Even strings are iterable objects, they contain a sequence of characters:</p>
+        <pre>
+																<code>for x in "banana":
+  print(x)</code>
+															</pre>
+        <h2>The break Statement</h2>
+        <p>With the break statement we can stop the loop before it has looped through all the items:</p>
+        <pre>
+																<code>fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  print(x)
+  if x == "banana":
+    break</code>
+															</pre>
+        <h2>The continue Statement</h2>
+        <p>With the continue statement we can stop the current iteration of the loop, and continue with the next:</p>
+        <pre>
+																<code>fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  if x == "banana":
+    continue
+  print(x)</code>
+															</pre>
+      </div>
+      <div class="python-functions">
+        <h1>Python Functions</h1>
+        <h2>Introduction</h2>
+        <p> A function is a block of code which only runs when it is called. You can pass data, known as parameters, into a function. A function can return data as a result. </p>
+        <h2>Creating a Function</h2>
+        <p>In Python a function is defined using the def keyword:</p>
+        <pre>
+																<code>def my_function():
+  print("Hello from a function")</code>
+															</pre>
+        <h2>Calling a Function</h2>
+        <p>To call a function, use the function name followed by parenthesis:</p>
+        <pre>
+																<code>def my_function():
+  print("Hello from a function")
+
+my_function()</code>
+															</pre>
+        <h2>Arguments</h2>
+        <p>Information can be passed into functions as arguments.</p>
+        <p>Arguments are specified after the function name, inside the parentheses. You can add as many arguments as you want, just separate them with a comma.</p>
+        <pre>
+																<code>def my_function(fname):
+  print(fname + " Refsnes")
+
+my_function("Emil")
+my_function("Tobias")
+my_function("Linus")</code>
+															</pre>
+      </div>
+      <div class="python-lambda">
+        <h1>Python Lambda</h1>
+        <p>A lambda function is a small anonymous function.</p>
+        <p>A lambda function can take any number of arguments, but can only have one expression.</p>
+        <h2>Syntax</h2>
+        <pre>
+																<code>lambda arguments : expression</code>
+															</pre>
+        <p>The expression is executed and the result is returned:</p>
+        <h2>Example</h2>
+        <pre>
+																<code>  
+x = lambda a : a + 10
+print(x(5))
+  </code>
+															</pre>
+        <p>Lambda functions can take any number of arguments:</p>
+        <h2>Example</h2>
+        <pre>
+																<code>  
+x = lambda a, b : a * b
+print(x(5, 6))
+  </code>
+															</pre>
+        <h2>Why Use Lambda Functions?</h2>
+        <p>The power of lambda is better shown when you use them as an anonymous function inside another function.</p>
+        <p>Say you have a function definition that takes one argument, and that argument will be multiplied with an unknown number:</p>
+        <pre>
+																<code>  
+def myfunc(n):
+  return lambda a : a * n
+  </code>
+															</pre>
+        <p>Use that function definition to make a function that always doubles the number you send in:</p>
+        <h2>Example</h2>
+        <pre>
+																<code>  
+def myfunc(n):
+  return lambda a : a * n
+
+mydoubler = myfunc(2)
+
+print(mydoubler(11))
+  </code>
+															</pre>
+        <p>Or, use the same function definition to make a function that always triples the number you send in:</p>
+        <h2>Example</h2>
+        <pre>
+																<code>  
+def myfunc(n):
+  return lambda a : a * n
+
+mytripler = myfunc(3)
+
+print(mytripler(11))
+  </code>
+															</pre>
+      </div>
+      <div class="python-arrays">
+        <h1>Python Arrays</h1>
+        <p>Note: Python does not have built-in support for Arrays, but Python Lists can be used instead.</p>
+        <h2>Arrays</h2>
+        <p>Arrays are used to store multiple values in one single variable:</p>
+        <h3>Example</h3>
+        <pre>
+																<code>  
+cars = ["Ford", "Volvo", "BMW"]
+  </code>
+															</pre>
+        <h2>What is an Array?</h2>
+        <p>An array is a special variable, which can hold more than one value at a time.</p>
+        <p>If you have a list of items (a list of car names, for example), storing the cars in single variables could look like this:</p>
+        <pre>
+																<code>  
+car1 = "Ford"
+car2 = "Volvo"
+car3 = "BMW"
+  </code>
+															</pre>
+        <p>However, what if you want to loop through the cars and find a specific one? And what if you had not 3 cars, but 300?</p>
+        <p>The solution is an array!</p>
+        <p>An array can hold many values under a single name, and you can access the values by referring to an index number.</p>
+        <h2>Access the Elements of an Array</h2>
+        <p>You refer to an array element by referring to the index number.</p>
+        <h3>Example</h3>
+        <pre>
+																<code>  
+x = cars[0]
+  </code>
+															</pre>
+        <h3>Example</h3>
+        <pre>
+																<code>  
+cars[0] = "Toyota"
+  </code>
+															</pre>
+        <h2>The Length of an Array</h2>
+        <p>Use the len() method to return the length of an array (the number of elements in an array).</p>
+        <h3>Example</h3>
+        <pre>
+																<code>  
+x = len(cars)
+  </code>
+															</pre>
+      </div>
+      <div class="classes">
+        <h1>Python Classes and Objects</h1>
+        <h2>Python Classes/Objects</h2>
+        <p>Python is an object oriented programming language.</p>
+        <p>Almost everything in Python is an object, with its properties and methods.</p>
+        <p>A Class is like an object constructor, or a "blueprint" for creating objects.</p>
+        <h2>Create a Class</h2>
+        <p>To create a class, use the keyword <code>class</code>: </p>
+        <pre>
+																<code>class MyClass:
+  x = 5</code>
+															</pre>
+        <h2>Create Object</h2>
+        <p>Now we can use the class named MyClass to create objects:</p>
+        <pre>
+																<code>p1 = MyClass()
+print(p1.x)</code>
+															</pre>
+        <h2>The __init__() Function</h2>
+        <p>The examples above are classes and objects in their simplest form, and are not really useful in real life applications.</p>
+        <p>All classes have a function called <code>__init__()</code>, which is always executed when the class is being initiated. </p>
+        <p>Use the <code>__init__()</code> function to assign values to object properties, or other operations that are necessary to do when the object is being created: </p>
+        <pre>
+																<code>class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+p1 = Person("John", 36)
+
+print(p1.name)
+print(p1.age)</code>
+															</pre>
+        <h2>The __str__() Function</h2>
+        <p>The <code>__str__()</code> function controls what should be returned when the class object is represented as a string. </p>
+        <p>If the <code>__str__()</code> function is not set, the string representation of the object is returned: </p>
+        <pre>
+																<code>class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+  def __str__(self):
+    return f"{self.name}({self.age})"
+
+p1 = Person("John", 36)
+
+print(p1)</code>
+															</pre>
+        <h2>Object Methods</h2>
+        <p>Objects can also contain methods. Methods in objects are functions that belong to the object.</p>
+        <p>Let us create a method in the Person class:</p>
+        <pre>
+																<code>class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+  def myfunc(self):
+    print("Hello my name is " + self.name)
+
+p1 = Person("John", 36)
+p1.myfunc()</code>
+															</pre>
+        <p>Note: The self parameter is a reference to the current instance of the class, and is used to access variables that belong to the class.</p>
+      </div>
+      <h1>Python Datetime</h1>
+      <h2>Python Dates</h2>
+      <p>A date in Python is not a data type of its own, but we can import a module named datetime to work with dates as date objects.</p>
+      <h2>Example</h2>
+      <p>Import the datetime module and display the current date:</p>
+      <pre>
+															<code>import datetime
+
+x = datetime.datetime.now()
+print(x)</code>
+														</pre>
+      <h2>Date Output</h2>
+      <p>When we execute the code from the example above the result will be:</p>
+      <pre>
+															<code>2024-03-29 16:38:47.923374</code>
+														</pre>
+      <p>The date contains year, month, day, hour, minute, second, and microsecond.</p>
+      <h2>Methods of datetime module</h2>
+      <p>The datetime module has many methods to return information about the date object.</p>
+      <p>Here are a few examples, you will learn more about them later in this chapter:</p>
+      <pre>
+															<code>import datetime
+
+x = datetime.datetime.now()
+
+print(x.year)
+print(x.strftime("%A"))</code>
+														</pre>
+      <h2>Creating Date Objects</h2>
+      <p>To create a date, we can use the datetime() class (constructor) of the datetime module.</p>
+      <p>The datetime() class requires three parameters to create a date: year, month, day.</p>
+      <h3>Example</h3>
+      <p>Create a date object:</p>
+      <pre>
+															<code>import datetime
+
+x = datetime.datetime(2020, 5, 17)
+
+print(x)</code>
+														</pre>
+      <p>The datetime() class also takes parameters for time and timezone (hour, minute, second, microsecond, tzone), but they are optional, and has a default value of 0, (None for timezone).</p>
+      <h1>Python Math</h1>
+      <h2>Built-in Math Functions</h2>
+      <p>The <code>min()</code> and <code>max()</code> functions can be used to find the lowest or highest value in an iterable: </p>
+      <pre>
+															<code>x = min(5, 10, 25)
+y = max(5, 10, 25)
+
+print(x)
+print(y)</code>
+														</pre>
+      <p>The <code>abs()</code> function returns the absolute (positive) value of the specified number: </p>
+      <pre>
+															<code>x = abs(-7.25)
+
+print(x)</code>
+														</pre>
+      <p>The <code>pow(x, y)</code> function returns the value of x to the power of y (xy): </p>
+      <pre>
+															<code>x = pow(4, 3)
+
+print(x)</code>
+														</pre>
+      <h2>The Math Module</h2>
+      <p>Python also has a built-in module called <code>math</code>, which extends the list of mathematical functions. </p>
+      <p>To use it, you must import the <code>math</code> module: </p>
+      <pre>
+															<code>import math</code>
+														</pre>
+      <p>When you have imported the <code>math</code> module, you can start using methods and constants of the module. </p>
+      <p>The <code>math.sqrt()</code> method for example, returns the square root of a number: </p>
+      <pre>
+															<code>x = math.sqrt(64)
+
+print(x)</code>
+														</pre>
+      <p>The <code>math.ceil()</code> method rounds a number upwards to its nearest integer, and the <code>math.floor()</code> method rounds a number downwards to its nearest integer, and returns the result: </p>
+      <pre>
+															<code>x = math.ceil(1.4)
+y = math.floor(1.4)
+
+print(x) # returns 2
+print(y) # returns 1</code>
+														</pre>
+      <p>The <code>math.pi</code> constant returns the value of PI (3.14...): </p>
+      <pre>
+															<code>x = math.pi
+
+print(x)</code>
+														</pre>
+      <h1>Python PIP</h1>
+      <h2>What is PIP?</h2>
+      <p>PIP is a package manager for Python packages, or modules if you like.</p>
+      <p>Note: If you have Python version 3.4 or later, PIP is included by default.</p>
+      <h2>What is a Package?</h2>
+      <p>A package contains all the files you need for a module.</p>
+      <p>Modules are Python code libraries you can include in your project.</p>
+      <h2>Check if PIP is Installed</h2>
+      <p>Navigate your command line to the location of Python's script directory, and type the following:</p>
+      <pre>
+															<code>pip --version</code>
+														</pre>
+      <h2>Install PIP</h2>
+      <p>If you do not have PIP installed, you can download and install it from <a href="https://pypi.org/project/pip/">this page</a>. </p>
+      <h2>Download a Package</h2>
+      <p>Downloading a package is very easy.</p>
+      <p>Open the command line interface and tell PIP to download the package you want.</p>
+      <p>Navigate your command line to the location of Python's script directory, and type the following:</p>
+      <pre>
+															<code>pip install camelcase</code>
+														</pre>
+      <h2>Using a Package</h2>
+      <p>Once the package is installed, it is ready to use.</p>
+      <p>Import the "camelcase" package into your project.</p>
+      <pre>
+															<code>import camelcase
+
+c = camelcase.CamelCase()
+
+txt = "hello world"
+
+print(c.hump(txt))</code>
+														</pre>
+      <h2>Find Packages</h2>
+      <p>Find more packages at <a href="https://pypi.org/">https://pypi.org/</a>. </p>
+      <h2>Remove a Package</h2>
+      <p>Use the uninstall command to remove a package:</p>
+      <pre>
+															<code>pip uninstall camelcase</code>
+														</pre>
+      <h2>List Packages</h2>
+      <p>Use the list command to list all the packages installed on your system:</p>
+      <pre>
+															<code>pip list</code>
+														</pre>
+      <h1>Python File Open</h1>
+      <h2>File Handling</h2>
+      <p>The key function for working with files in Python is the <code>open()</code> function. </p>
+      <p>The <code>open()</code> function takes two parameters: filename and mode. </p>
+      <p>There are four different methods (modes) for opening a file:</p>
+      <ul>
+        <li>
+          <code>"r"</code> - Read - Default value. Opens a file for reading, error if the file does not exist
+        </li>
+        <li>
+          <code>"a"</code> - Append - Opens a file for appending, creates the file if it does not exist
+        </li>
+        <li>
+          <code>"w"</code> - Write - Opens a file for writing, creates the file if it does not exist
+        </li>
+        <li>
+          <code>"x"</code> - Create - Creates the specified file, returns an error if the file exists
+        </li>
+      </ul>
+      <p>In addition, you can specify if the file should be handled as binary or text mode:</p>
+      <ul>
+        <li>
+          <code>"t"</code> - Text - Default value. Text mode
+        </li>
+        <li>
+          <code>"b"</code> - Binary - Binary mode (e.g., images)
+        </li>
+      </ul>
+      <h2>Syntax</h2>
+      <p>To open a file for reading it is enough to specify the name of the file:</p>
+      <pre>
+															<code>f = open("demofile.txt")</code>
+														</pre>
+      <p>The code above is the same as:</p>
+      <pre>
+															<code>f = open("demofile.txt", "rt")</code>
+														</pre>
+      <p>Because <code>"r"</code> for read and <code>"t"</code> for text are the default values, you do not need to specify them. </p>
+      <p>Note: Make sure the file exists, or else you will get an error.</p>
+      <h1>File Handling Example</h1>
+      <p>Assume we have the following file, located in the same folder as Python:</p>
+      <p>
+        <code>demofile.txt</code>
+      </p>
+      <pre>
+Hello! Welcome to demofile.txt
+This file is for testing purposes.
+Good Luck!
+        </pre>
+      <p>To open the file, use the built-in <code>open()</code> function. </p>
+      <p>The <code>open()</code> function returns a file object, which has a <code>read()</code> method for reading the content of the file: </p>
+      <pre>
+															<code>f = open("demofile.txt", "r")
+print(f.read())</code>
+														</pre>
+      <p>If the file is located in a different location, you will have to specify the file path, like this:</p>
+      <pre>
+															<code>f = open("D:\\myfiles\\welcome.txt", "r")
+print(f.read())</code>
+														</pre>
+      <p>Read Only Parts of the File</p>
+      <p>By default the <code>read()</code> method returns the whole text, but you can also specify how many characters you want to return: </p>
+      <pre>
+															<code>f = open("demofile.txt", "r")
+print(f.read(5))</code>
+														</pre>
+      <p>Read Lines</p>
+      <p>You can return one line by using the <code>readline()</code> method: </p>
+      <pre>
+															<code>f = open("demofile.txt", "r")
+print(f.readline())</code>
+														</pre>
+      <p>By calling <code>readline()</code> two times, you can read the two first lines: </p>
+      <pre>
+															<code>f = open("demofile.txt", "r")
+print(f.readline())
+print(f.readline())</code>
+														</pre>
+      <p>By looping through the lines of the file, you can read the whole file, line by line:</p>
+      <pre>
+															<code>f = open("demofile.txt", "r")
+for x in f:
+  print(x)</code>
+														</pre>
+      <p>Close Files</p>
+      <p>It is a good practice to always close the file when you are done with it:</p>
+      <pre>
+															<code>f = open("demofile.txt", "r")
+print(f.readline())
+f.close()</code>
+														</pre>
+      <h1>Python File Write Example</h1>
+      <p>To write to an existing file, you must add a parameter to the <code>open()</code> function: </p>
+      <ul>
+        <li>
+          <strong>"a"</strong> - Append - will append to the end of the file
+        </li>
+        <li>
+          <strong>"w"</strong> - Write - will overwrite any existing content
+        </li>
+      </ul>
+      <h2>Example:</h2>
+      <pre>
+															<code>f = open("demofile2.txt", "a")
+f.write("Now the file has more content!")
+f.close()
+
+# Open and read the file after the appending:
+f = open("demofile2.txt", "r")
+print(f.read())</code>
+														</pre>
+      <h2>Example:</h2>
+      <pre>
+															<code>f = open("demofile3.txt", "w")
+f.write("Woops! I have deleted the content!")
+f.close()
+
+# Open and read the file after the overwriting:
+f = open("demofile3.txt", "r")
+print(f.read())</code>
+														</pre>
+      <p>Note: the <strong>"w"</strong> method will overwrite the entire file. </p>
+      <h2>Create a New File</h2>
+      <p>To create a new file in Python, use the <code>open()</code> method, with one of the following parameters: </p>
+      <ul>
+        <li>
+          <strong>"x"</strong> - Create - will create a file, returns an error if the file exists
+        </li>
+        <li>
+          <strong>"a"</strong> - Append - will create a file if the specified file does not exist
+        </li>
+        <li>
+          <strong>"w"</strong> - Write - will create a file if the specified file does not exist
+        </li>
+      </ul>
+      <h2>Example:</h2>
+      <pre>
+															<code>f = open("myfile.txt", "x")
+# Result: a new empty file is created!</code>
+														</pre>
+      <h2>Example:</h2>
+      <pre>
+															<code>f = open("myfile.txt", "w")
+# Create a new file if it does not exist.</code>
+														</pre>
+      <h1>Delete File and Folder</h1>
+      <h2>Delete a File</h2>
+      <p>To delete a file using Python, you can use the <code>os.remove()</code> function from the OS module. </p>
+      <h3>Example:</h3>
+      <pre>
+															<code>import os
+os.remove("demofile.txt")
+</code>
+														</pre>
+      <h2>Check if File Exists</h2>
+      <p>Before deleting a file, it's a good practice to check if the file exists using the <code>os.path.exists()</code> function. </p>
+      <h3>Example:</h3>
+      <pre>
+															<code>import os
+if os.path.exists("demofile.txt"):
+    os.remove("demofile.txt")
+else:
+    print("The file does not exist")
+</code>
+														</pre>
+      <h2>Delete a Folder</h2>
+      <p>To delete an entire folder, you can use the <code>os.rmdir()</code> method from the OS module. Note that you can only remove empty folders using this method. </p>
+      <h3>Example:</h3>
+      <pre>
+															<code>import os
+os.rmdir("myfolder")
+</code>
+														</pre>
+      <footer class="footer"> &copy; copyright @ 2024 by <span>mr. mohamad</span> | all rights reserved! </footer>
+      <!-- custom js file link  -->
+      <script src="js/script.js"></script>
+  </body>
+</html>
